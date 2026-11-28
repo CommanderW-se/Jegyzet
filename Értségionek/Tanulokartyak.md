@@ -1,6 +1,6 @@
 # Tanulókártyák
 
-**82 kérdés–válasz kártya.** Először mondd ki a választ, csak utána nyisd le. A hivatkozott tételben találod a forrásokat és a részletes magyarázatot. A forráshiányos részekből nem készültek kitalált kártyák.
+**103 kérdés–válasz kártya.** Először mondd ki a választ, csak utána nyisd le. A hivatkozott tételben találod a forrásokat és a részletes magyarázatot. A forráshiányos részekből nem készültek kitalált kártyák.
 
 ## 1. Kik alkotják a görög tragikus triászt?
 
@@ -901,5 +901,236 @@ A jobbágyi függés általános megszüntetése úgy, hogy a földesúri kárt�
 <summary>Válasz</summary>
 
 Rögzítette a fennálló hatalmi helyzetet és megszilárdította a három részre szakadást.
+
+</details>
+
+## 83. Mi az invokáció és a propozíció?
+
+*Irodalom, 1. tétel – [Irodalom.md](Irodalom.md)*
+
+<details>
+<summary>Válasz</summary>
+
+Az invokáció segítségkérés a múzsától; a propozíció témamegjelölés.
+
+</details>
+
+## 84. Mit jelent az in medias res és az enumeráció?
+
+*Irodalom, 1. tétel – [Irodalom.md](Irodalom.md)*
+
+<details>
+<summary>Válasz</summary>
+
+A dolgok közepébe vágó kezdést, illetve seregszemlét.
+
+</details>
+
+## 85. Melyik mű szereplője Télemakhosz, és mi a mű műfaja?
+
+*Irodalom, 1. tétel – [Irodalom.md](Irodalom.md)*
+
+<details>
+<summary>Válasz</summary>
+
+Homérosz Odüsszeiájáé; műfaja eposz.
+
+</details>
+
+## 86. Melyik bibliai részhez tartozik Noé, Jónás, Júdás és Lukács?
+
+*Irodalom, 3. tétel – [Irodalom.md](Irodalom.md)*
+
+<details>
+<summary>Válasz</summary>
+
+Noé és Jónás az Ószövetséghez; Júdás és Lukács az Újszövetséghez.
+
+</details>
+
+## 87. Mi a balladai homály?
+
+*Irodalom, 14. tétel – [Irodalom.md](Irodalom.md)*
+
+<details>
+<summary>Válasz</summary>
+
+A sűrített, kihagyásos elbeszélés miatt a történet egyes részeit az olvasónak utalásokból kell kikövetkeztetnie.
+
+</details>
+
+## 88. Mely témákat emeli ki az új jegyzet Arany késői balladáinál?
+
+*Irodalom, 14. tétel – [Irodalom.md](Irodalom.md)*
+
+<details>
+<summary>Válasz</summary>
+
+Szerelmi konfliktusokat, nagyvárosi témákat és babonaságot; példái a Tengeri-hántás és a Híd-avatás.
+
+</details>
+
+## 89. Milyen ellentét jellemzi a Híd-avatás hangvételét a tanórai értelmezés szerint?
+
+*Irodalom, 14. tétel – [Irodalom.md](Irodalom.md)*
+
+<details>
+<summary>Válasz</summary>
+
+A téma tragikus és sötét, miközben a stílus ironikus.
+
+</details>
+
+## 90. Mely hangtörvény példája a szabadság?
+
+*Magyar, 4. tétel – [Magyar.md](Magyar.md)*
+
+<details>
+<summary>Válasz</summary>
+
+Összeolvadás: a d + s kapcsolat a kiejtésben cs hangként hallatszik.
+
+</details>
+
+## 91. Mely hangtörvény szemléltethető a mondta és az otthon szóval?
+
+*Magyar, 4. tétel – [Magyar.md](Magyar.md)*
+
+<details>
+<summary>Válasz</summary>
+
+A mondta a kiesés, az otthon a rövidülés példája.
+
+</details>
+
+## 92. Mi a helyi kisérettségi szövegalkotás három választási lehetősége az új jegyzet szerint?
+
+*Magyar, 9. tétel – [Magyar.md](Magyar.md)*
+
+<details>
+<summary>Válasz</summary>
+
+Verselemzés, novellaelemzés vagy esszé. A jegyzet 400 szavas célt, 360 szavas minimumot és 800 szavas maximumot ad meg.
+
+</details>
+
+## 93. Milyen pontokat vizsgálj egy verselemzésben?
+
+*Magyar, 9. tétel – [Magyar.md](Magyar.md)*
+
+<details>
+<summary>Válasz</summary>
+
+Cím, hangulat, műfaj, téma, beszédhelyzet, szerkezet, verselés és rímelés, költői képek és eszközök, értelmezés.
+
+</details>
+
+## 94. Miért nem jó szóösszetételi példa a szép virág?
+
+*Magyar, 11. tétel – [Magyar.md](Magyar.md)*
+
+<details>
+<summary>Válasz</summary>
+
+Két különírt szóból álló, jelzős alárendelő szószerkezet.
+
+</details>
+
+## 95. Hogyan épül fel a bulé Kleiszthenész területi reformjában?
+
+*Történelem, 1. tétel – [Tori.md](Tori.md)*
+
+<details>
+<summary>Válasz</summary>
+
+Tíz phülé ad 50–50 tagot, összesen ötszázat.
+
+</details>
+
+## 96. Mit jelent az osztrakiszmosz?
+
+*Történelem, 1. tétel – [Tori.md](Tori.md)*
+
+<details>
+<summary>Válasz</summary>
+
+Cserépszavazást; részletes menetét a megadott jegyzet nem fejti ki.
+
+</details>
+
+## 97. Milyen feladatú választott tisztség a sztratégosz?
+
+*Történelem, 1. tétel – [Tori.md](Tori.md)*
+
+<details>
+<summary>Válasz</summary>
+
+Hadügyi és külügyi feladatokkal jár; a jegyzet Periklész tizenötszöri megválasztását említi.
+
+</details>
+
+## 98. Miért nem jelentett az athéni demokrácia minden lakosra kiterjedő politikai részvételt?
+
+*Történelem, 1. tétel – [Tori.md](Tori.md)*
+
+<details>
+<summary>Válasz</summary>
+
+A politikai jogok korlátozottak voltak; maga a forrás is sokak kizárását emeli ki. A jogosultság pontos feltételei még pótlandók.
+
+</details>
+
+## 99. Mi a predesztináció?
+
+*Történelem, 12. tétel – [Tori.md](Tori.md)*
+
+<details>
+<summary>Válasz</summary>
+
+Eleve elrendelés; a kálvini tanítás egyik központi fogalma.
+
+</details>
+
+## 100. Milyen kulturális következményei vannak az anyanyelvű bibliahasználatnak a jegyzet szerint?
+
+*Történelem, 12. tétel – [Tori.md](Tori.md)*
+
+<details>
+<summary>Válasz</summary>
+
+Fejlődnek az anyanyelvi kultúrák, nyomdák és oktatási intézmények.
+
+</details>
+
+## 101. Mit emel ki a forrás az unitárius és az anabaptista irányzatból?
+
+*Történelem, 12. tétel – [Tori.md](Tori.md)*
+
+<details>
+<summary>Válasz</summary>
+
+Az unitáriusok a Szentháromságot vetik el; az anabaptisták a felnőttkori vallásválasztást és újrakeresztelést hangsúlyozzák.
+
+</details>
+
+## 102. Mit jelent a burzsoázia és a proletariátus az ipari forradalom jegyzetében?
+
+*Történelem, 15. tétel – [Tori.md](Tori.md)*
+
+<details>
+<summary>Válasz</summary>
+
+A burzsoázia a vállalkozók és gyártulajdonosok rétege; a proletariátus a munkásság.
+
+</details>
+
+## 103. Milyen környezeti következményeket emel ki az új ipari forradalom jegyzet?
+
+*Történelem, 15. tétel – [Tori.md](Tori.md)*
+
+<details>
+<summary>Válasz</summary>
+
+Erdőirtást, bányászat miatti tájátalakítást, valamint a gyárak és gőzgépek füstjét.
 
 </details>

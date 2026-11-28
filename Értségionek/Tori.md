@@ -4,13 +4,40 @@ A mellékelt tétellista 16 tételének sorrendjében. **A repó történelmi t�
 
 ## 1. Az athéni államszervezet a demokrácia virágkorában
 
-**Forráshiány: a követelménylista megvan, a kidolgozás hiányzik.**
+### Tér és idő
 
-A tétellista szerint szükséges: **Kr. e. 5. század, az athéni demokrácia kialakulása és működése, Kleiszthenész, démosz, társadalomszerkezet, Attika**, térbeli és időbeli elhelyezés, térképhasználat.
+**Athén, Attika; a demokrácia virágkora a Kr. e. 5. század.** A démosz és a társadalomszerkezet bemutatását a tétellista is kéri.
 
-A rendelkezésre álló mellékletek és repófájlok nem tartalmaznak ehhez elegendő magyarázatot. A drámairodalmi Athén-utalások nem helyettesítik az államszervezeti tételt.
+### Kleiszthenész reformjai
 
-Forrás: a mellékelt tétellista; `Töri/Kiséretségi tételek.yml`.
+- **Kr. e. 508:** a tanórai jegyzet Kleiszthenész reformjaihoz kapcsolja.
+- **Területi felosztás:** tíz phülé; mindegyik 50 tagot ad az ötszázak tanácsába.
+- **Bulé:** az ötszázak tanácsa, a napi ügyek intézésében vesz részt; tagjait sorsolják.
+- **Osztrakiszmosz:** cserépszavazás. A részletes eljárást a forrás nem fejti ki.
+
+### Intézmények és tisztségviselők
+
+| Intézmény / tisztség | A jegyzetben megadott szerep |
+|---|---|
+| **Népgyűlés** | Helyszíne a Pnüx; a politikai részvétel központi fóruma |
+| **Bulé** | Ötszáz tag, a tíz phüléből 50–50; napi ügyek |
+| **Esküdtbíróság** | A jegyzet 6000 kiválasztott tagot említ |
+| **Sztratégosz** | Választott tisztség, hadügyi és külügyi feladatok |
+| **Tamiasz** | Választott pénzügyi tisztségviselő |
+| **Arkhónok** | Szerepük háttérbe szorul |
+
+**Periklész:** a forrás szerint tizenötször választották sztratégosszá. Népszerűségéhez a napidíj bevezetése is hozzájárult.
+
+### Társadalom és értékelés
+
+- A jegyzet három csoportot különít el: **szabad polgárok, együttlakók, rabszolgák**.
+- **Közvetlen demokrácia:** a politikai közösség részvétele közvetlen.
+- Korlátja, hogy **sokan nem vehettek részt a politikában**. Az athéni berendezkedés másokra erőltetését is bírálja a forrás.
+- A „minden 20 éven felüli férfi” megfogalmazás önmagában félrevezető: a forrás saját társadalmi felsorolása és kizárásra utaló mondata mellett sem értelmezhető minden lakosra kiterjedő jogként. A jogosultság pontos feltételeit még pótolni kell.
+
+**Pótlandó:** a démosz fogalmának kifejtése, a népgyűlés jogköre, a politikai jogosultság feltételei, a cserépszavazás menete és az Areioszpagosz szerepe. A forrás „középkori” minősítését nem vettem át az ókori Athénra.
+
+Forrás: [Töri/Athéni_Demokrácia.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/T%C3%B6ri/Ath%C3%A9ni_Demokr%C3%A1cia.yml); a mellékelt tétellista; [Töri/Kiséretségi tételek.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/T%C3%B6ri/Kis%C3%A9rets%C3%A9gi%20t%C3%A9telek.yml).
 
 ## 2. A kereszténység kialakulása, tanai és elterjedése
 
@@ -27,6 +54,12 @@ Forrás: a mellékelt tétellista; `Töri/Kiséretségi tételek.yml`.
 - A keresztény hit szerint ő a **Messiás, a Megváltó**.
 - Pontius Pilatus helytartósága alatt keresztre feszítették; követői feltámadását hirdették.
 - Életéről és tanításairól az **evangéliumok** szólnak az Újszövetségben.
+
+### A terjedés társadalmi háttere
+
+Az új tanórai jegyzet a római istenekbe vetett hit megrendülését, a vallási kapaszkodó keresését és a nagyvárosok zsidó diaszpóráját emeli ki. A **tevékeny szeretet**, a megbocsátás és a szegények segítése központi tanítás. A páli fordulat a pogányok mellett a szegényeket támogató gazdagok számára is nyitott közösséget hangsúlyoz.
+
+Forrás ehhez a részhez: [Töri/Vallások.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/T%C3%B6ri/Vall%C3%A1sok.yml), Kereszténység.
 
 ### Pál apostol és az egyház
 
@@ -72,6 +105,14 @@ Forrás: `XJnq8PBX.jpg`, `0S-iL_JC.jpg`, `N1XCuqnf.jpg`, `jG4J3Qzq.jpg`, `IYx7x5
 - A vallás és az államhatalom szorosan összekapcsolódik.
 - A **dzsihád** a forrás szerint Isten útján tett erőfeszítés; nem szűkíthető kizárólag háborúra.
 
+### A közösség és az állam
+
+- Az új jegyzet a Mohamed utáni vezetés kérdéséhez kapcsolja a **szunnita és síita irányzat** elkülönülését; a síita álláspontnál Mohamed vejét emeli ki. A részletes történeti folyamat nincs kifejtve.
+- A **kalifátusokban** a vallási tanítás a világi élet szabályozására is hat.
+- A meghódított, más vallású népesség megadóztatása a forrásban a berendezkedés egyik jellemzője.
+
+Forrás ehhez a részhez: [Töri/Vallások.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/T%C3%B6ri/Vall%C3%A1sok.yml), Iszlám. Az öt pillérhez tévesen hozzásorolt további előírásokat nem vettem át a pillérek közé; a fogalmaknál a részletesebb képmellékleteket követtem.
+
 ### Hódítások és feltartóztatás
 
 - Terjeszkedés: **Szíria, Palesztina, Egyiptom, Észak-Afrika, Perzsia**, majd az Ibériai-félsziget.
@@ -99,7 +140,7 @@ Forrás: `58NTtUCl.jpg`, `_DK7IQVU.jpg`, `Dopluuo1.jpg`, `hGvvm-Zo.jpg`, `LqacfA
 
 **Pótlandó:** a középkori jobbágyság kialakulása, teljes jog- és kötelezettségrendszere, az uradalom részei, földművelési eszközök és módszerek.
 
-Forrás: `Törivázlatok2627_1.pdf`, 7. oldal; `Töri/18.század.yml`; `Töri/NagyFöldrajziFelfedezések.yml`, korai kapitalizmus.
+Forrás: `Törivázlatok2627_1.pdf`, 7. oldal; [Töri/18.század.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/T%C3%B6ri/18.sz%C3%A1zad.yml); [Töri/NagyFöldrajziFelfedezések.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/T%C3%B6ri/NagyF%C3%B6ldrajziFelfedez%C3%A9sek.yml), korai kapitalizmus.
 
 ## 5. A középkori városok, céhek és kereskedelem
 
@@ -113,7 +154,7 @@ Kapcsolódó, későbbi anyag:
 
 **Pótlandó:** a városi önkormányzat, kiváltságok, lakosság, céhszervezet és középkori kereskedelmi útvonalak.
 
-Forrás: `Töri/14.századi magyar.yml`; `Történelem3.pdf`, 5. oldal; `Töri/NagyFöldrajziFelfedezések.yml`.
+Forrás: [Töri/14.századi magyar.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/T%C3%B6ri/14.sz%C3%A1zadi%20magyar.yml); `Történelem3.pdf`, 5. oldal; [Töri/NagyFöldrajziFelfedezések.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/T%C3%B6ri/NagyF%C3%B6ldrajziFelfedez%C3%A9sek.yml).
 
 ## 6. Géza és Szent István államszervező tevékenysége
 
@@ -155,7 +196,7 @@ A **várjobbágy** itt katonai-szervezeti szerepet jelöl; nem azonos automatiku
 
 **Összefüggés:** a királyi földbirtok biztosítja a hatalom anyagi alapját, a vármegye a területi szervezetet, az egyház a keresztény állam intézményi hátterét.
 
-Forrás: `Töri/Állam alapítás.yml`. Az egységesítés vitatható részleteit és a koronázás forrásban megadott bizonytalan helyszínét nem vettem át.
+Forrás: [Töri/Állam alapítás.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/T%C3%B6ri/%C3%81llam%20alap%C3%ADt%C3%A1s.yml). Az egységesítés vitatható részleteit és a koronázás forrásban megadott bizonytalan helyszínét nem vettem át.
 
 ## 7. IV. Béla, a tatárjárás és az újjáépítés
 
@@ -182,7 +223,7 @@ A repó a tatárjárás utáni intézkedésekhez köti a **„második honalapí
 
 **Pótlandó:** az újjáépítés, várépítés, telepítések és birtokpolitika részletes tanórai anyaga. A kivonulás egyetlen okra szűkített magyarázatát nem vettem át biztos tényként.
 
-Forrás: `Töri/12.század.yml`.
+Forrás: [Töri/12.század.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/T%C3%B6ri/12.sz%C3%A1zad.yml).
 
 ## 8. Az Aranybulla legfontosabb elemei
 
@@ -195,7 +236,7 @@ Forrás: `Töri/12.század.yml`.
 
 **Pótlandó:** a tételben elvárt többi pont és pontos jogi tartalmuk. E néhány részletből nem állítható össze teljes Aranybulla-felelet.
 
-Forrás: `Töri/12.század.yml`; `Történelem3.pdf`, 5. oldal; `Törivázlatok2627_1.pdf`, 12. oldal.
+Forrás: [Töri/12.század.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/T%C3%B6ri/12.sz%C3%A1zad.yml); `Történelem3.pdf`, 5. oldal; `Törivázlatok2627_1.pdf`, 12. oldal.
 
 ## 9. A királyi hatalom megszilárdítása: I. Károly
 
@@ -232,7 +273,7 @@ Forrás: `Töri/12.század.yml`; `Történelem3.pdf`, 5. oldal; `Törivázlatok2
 - **Bécset elkerülő kereskedelmi útvonal**, dinasztikus együttműködés.
 - A lengyel öröklési megállapodás **Lajos** későbbi trónra kerülését készíti elő; nem Károly lett lengyel király.
 
-Forrás: `Történelem3.pdf`, 1–5. oldal; `Töri/14.századi magyar.yml`.
+Forrás: `Történelem3.pdf`, 1–5. oldal; [Töri/14.századi magyar.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/T%C3%B6ri/14.sz%C3%A1zadi%20magyar.yml).
 
 ## 10. Hunyadi Mátyás: királyi hatalom, jövedelmek és külpolitika
 
@@ -267,7 +308,7 @@ Mátyás közép-európai nagyhatalmi helyzetre és császári címre törekedet
 
 **Reneszánsz udvar, humanizmus, Beatrix**, budai és visegrádi építkezések, könyvkultúra. Az udvari művészet az uralkodói tekintélyt is szolgálja.
 
-Forrás: `Történelem3.pdf`, 9–17. oldal; `Töri/14.századi magyar.yml`.
+Forrás: `Történelem3.pdf`, 9–17. oldal; [Töri/14.századi magyar.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/T%C3%B6ri/14.sz%C3%A1zadi%20magyar.yml).
 
 ## 11. Nagy földrajzi felfedezések és korai kapitalizmus
 
@@ -307,7 +348,7 @@ Forrás: `Történelem3.pdf`, 9–17. oldal; `Töri/14.századi magyar.yml`.
 - A polgárság és a kereskedő-vállalkozók szerepe növekszik.
 - **Európai munkamegosztás:** Nyugat-Európa iparcikkeket, Kelet-Közép-Európa inkább mezőgazdasági termékeket szállít; a keleti földesúri gazdaságokban növekedhetnek a jobbágyi terhek.
 
-Forrás: `Töri/NagyFöldrajziFelfedezések.yml`. A tordesillasi dátumnál a forrás helyes, ismételt **1494** adatát követtem a későbbi elírással szemben.
+Forrás: [Töri/NagyFöldrajziFelfedezések.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/T%C3%B6ri/NagyF%C3%B6ldrajziFelfedez%C3%A9sek.yml). A tordesillasi dátumnál a forrás helyes, ismételt **1494** adatát követtem a későbbi elírással szemben.
 
 ## 12. Reformáció és a protestantizmus Magyarországon
 
@@ -316,6 +357,34 @@ Forrás: `Töri/NagyFöldrajziFelfedezések.yml`. A tordesillasi dátumnál a fo
 - **16. század:** az egyház megújítására irányuló mozgalom, protestáns felekezetek kialakulása.
 - **Luther Márton, 1517, 95 tétel**; fellépés az egyházi visszaélések és a búcsúcédulák árusítása ellen.
 - Fő elvek a repóban: **hit általi megigazulás, a Szentírás elsődlegessége**.
+
+### Előzmények és lutheri tanok
+
+- **Az egyház elvilágiasodása**, az elvek és az életvitel közötti ellentmondás, a búcsúcédulák gyakorlata elégedetlenséget vált ki.
+- A német területek politikai megosztottsága és egyes fejedelmek támogatása segíti a reformáció terjedését.
+- **Hit általi üdvözülés**, a Biblia tanulmányozása és anyanyelvű közvetítése kerül előtérbe.
+- Az anyanyelvűség ösztönzi a **nyomdák, iskolák és a nemzeti kultúrák** fejlődését.
+- Az **augsburgi vallásbéke** alapelve a jegyzetben: „akié a föld, azé a vallás”; a terület urának vallásválasztása meghatározó.
+
+### Irányzatok összehasonlítása
+
+| Irányzat | Kiemelt tan / sajátosság | A forrásban jelölt terület |
+|---|---|---|
+| **Lutheri / evangélikus** | Hit általi üdvözülés, Szentírás, anyanyelvűség | Német területek, Skandinávia |
+| **Kálvini / református** | Predesztináció, egyszerű életvitel, közösségi szerep | Svájc, Hollandia, Skócia |
+| **Antitrinitárius / unitárius** | A Szentháromság elvetése | Erdély |
+| **Anabaptista** | Felnőttkori vallásválasztás, újrakeresztelés | A jegyzet nem ad külön területet |
+| **Anglikán** | A forrás megnevezi, tanait nem fejti ki | Anglia |
+
+### Kálvin tanai a jegyzet alapján
+
+- **Predesztináció:** eleve elrendelés.
+- A szorgalom és a siker a tanórai vázlatban az isteni kiválasztottság jeléhez kapcsolódik.
+- **Egyszerű életvitel, munka és a pénz megbecsülése**; a jegyzet ezeket a polgárosodással kapcsolja össze.
+- Az egyházszervezetben fontos a **közösség szerepe**.
+- A forrás megemlíti a zsarnoki uralkodó eltávolításának elvét, de feltételeit nem részletezi.
+
+Forrás ehhez a három részhez: [Töri/Vallások.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/T%C3%B6ri/Vall%C3%A1sok.yml), Reformáció és Ellen reformáció. A „nincs szükség az egyházra” és „ez lesz a tőkés gazdaság alapja” leegyszerűsítő állításokat nem emeltem át általános meghatározásként.
 
 ### Magyarországi terjedés
 
@@ -340,9 +409,9 @@ Forrás: `Töri/NagyFöldrajziFelfedezések.yml`. A tordesillasi dátumnál a fo
 - **1635: nagyszombati egyetem** alapítása.
 - A felekezeti különbségek mellett közös keresztény alapok is vannak: Biblia, Jézus megváltói szerepe, erkölcsi tanítás.
 
-**Pótlandó:** Kálvin tanainak és a protestantizmus teljes európai elterjedésének részletes összehasonlítása; a meglévő anyag főként Magyarországra összpontosít.
+**Pótlandó:** az anglikán irányzat részletes tanai és a zsarnokkal szembeni fellépés pontos feltételei. Az új forrás Luther és Kálvin összehasonlításához már ad alapot.
 
-Forrás: `Töri/NagyFöldrajziFelfedezések.yml`, reformáció; `Történelem_orsz3részreszakadása_reformációmagyarországon_várháborúk (1)-1.pdf`, 9–11. oldal.
+Forrás: [Töri/NagyFöldrajziFelfedezések.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/T%C3%B6ri/NagyF%C3%B6ldrajziFelfedez%C3%A9sek.yml), reformáció; `Történelem_orsz3részreszakadása_reformációmagyarországon_várháborúk (1)-1.pdf`, 9–11. oldal.
 
 ## 13. A Rákóczi-szabadságharc és a szatmári béke
 
@@ -382,7 +451,7 @@ Forrás: `Töri/NagyFöldrajziFelfedezések.yml`, reformáció; `Történelem_or
 
 **Értékelés:** katonai vereség mellett a béke reális kompromisszum, amely megőrizte a rendi különállás fontos elemeit.
 
-Forrás: `Törivázlatok2627_1.pdf`, 12–17. oldal; `Töri/18.század.yml`.
+Forrás: `Törivázlatok2627_1.pdf`, 12–17. oldal; [Töri/18.század.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/T%C3%B6ri/18.sz%C3%A1zad.yml).
 
 ## 14. Mária Terézia
 
@@ -405,7 +474,7 @@ Forrás: `Törivázlatok2627_1.pdf`, 12–17. oldal; `Töri/18.század.yml`.
 - A **Ratio Educationis** az egyházi iskolákat nem egyszerűen megszünteti, hanem állami ellenőrzést és egységesebb szabályozást vezet be.
 - A forrás szerint a 6–12 évesek oktatásának általános elve megjelenik, de a feltételek hiánya miatt nem azonos a teljes körűen megvalósított tankötelezettséggel.
 
-Forrás: `Törivázlatok2627_1.pdf`, 5–8. oldal; `Töri/18.század.yml`.
+Forrás: `Törivázlatok2627_1.pdf`, 5–8. oldal; [Töri/18.század.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/T%C3%B6ri/18.sz%C3%A1zad.yml).
 
 ## 15. Az ipari forradalom
 
@@ -434,6 +503,17 @@ Forrás: `Törivázlatok2627_1.pdf`, 5–8. oldal; `Töri/18.század.yml`.
 - Népességi, társadalmi és infrastrukturális változások.
 - Az infrastruktúra a termelés és élet működését segítő rendszereket foglalja magában, például közlekedést és hitelintézeteket.
 
+### Társadalmi és környezeti átalakulás
+
+- **Népességnövekedés:** fejlődő mezőgazdaság és közegészségügy; a forrás a vetésforgót és az istállózó állattartást emeli ki.
+- **Burzsoázia:** vállalkozók, gyártulajdonosok. **Proletariátus:** munkásság; jelentős részük a paraszti népességből kerül ki.
+- **Városok:** vízhálózat, szennyvízelvezetés és más infrastruktúra fejlesztése válik fontossá.
+- **Közlekedés:** a vasút összeköti a kitermelőhelyeket, gyárakat és piacokat, csökkenti a szállítás idejét, személyforgalmat is bonyolít. Az információáramlás és a hadseregek mozgatása is gyorsul.
+- **Környezeti terhelés:** erdőirtás, bányászat miatti tájátalakítás, gyárak és gőzgépek füstje.
+- **Tömegtermelés:** a manufaktúrákat fokozatosan a gépi gyáripar váltja fel.
+
+Forrás ehhez a részhez: [Töri/IpariForradalom.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/T%C3%B6ri/IpariForradalom.yml), az új első ipari forradalom és következményei rész. A vetésforgó merev „kétéves” leírását és a klímaváltozás egyetlen kezdőponthoz kötését nem vettem át.
+
 ### Második ipari forradalom – rövid kiegészítés
 
 - A repó az **1870-es évektől** számítja.
@@ -443,7 +523,7 @@ Forrás: `Törivázlatok2627_1.pdf`, 5–8. oldal; `Töri/18.század.yml`.
 
 **Pótlandó:** ha a vizsgán a második ipari forradalom részletes találmányai és társadalmi következményei is kellenek, a repó rövid felsorolása ehhez kevés.
 
-Forrás: `V.-Az-új-eszmék-és-az-iparosodás-kora_töri2.pdf`, 1–4. oldal; `Töri/IpariForradalom.yml`.
+Forrás: `V.-Az-új-eszmék-és-az-iparosodás-kora_töri2.pdf`, 1–4. oldal; [Töri/IpariForradalom.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/T%C3%B6ri/IpariForradalom.yml).
 
 ## 16. Reformkor: Széchenyi és Kossuth programja
 
@@ -492,7 +572,7 @@ Forrás: `V.-Az-új-eszmék-és-az-iparosodás-kora_töri2.pdf`, 1–4. oldal; `
 
 A magyar nyelv és nemzetépítés mellett más népek nemzeti mozgalmai is erősödnek. A magyar politikai nemzet elképzelése és a nemzetiségi önállósági törekvések között feszültség alakul ki.
 
-Forrás: `Töri/Reformkor.yml`; `V.-Az-új-eszmék-és-az-iparosodás-kora_töri2.pdf`, 5–17. oldal.
+Forrás: [Töri/Reformkor.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/T%C3%B6ri/Reformkor.yml); `V.-Az-új-eszmék-és-az-iparosodás-kora_töri2.pdf`, 5–17. oldal.
 
 ## Kiegészítő tétel: Mohács és az ország három részre szakadása
 
@@ -519,4 +599,4 @@ Forrás: `Töri/Reformkor.yml`; `V.-Az-új-eszmék-és-az-iparosodás-kora_töri
 
 **Összefüggés:** a belső trónharc és a két nagyhatalom versengése együtt akadályozza az ország egységének helyreállítását.
 
-Forrás: `Töri/Kiséretségi tételek.yml`; `Történelem_orsz3részreszakadása_reformációmagyarországon_várháborúk (1)-1.pdf`, 1–5. és 12–16. oldal.
+Forrás: [Töri/Kiséretségi tételek.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/T%C3%B6ri/Kis%C3%A9rets%C3%A9gi%20t%C3%A9telek.yml); `Történelem_orsz3részreszakadása_reformációmagyarországon_várháborúk (1)-1.pdf`, 1–5. és 12–16. oldal.

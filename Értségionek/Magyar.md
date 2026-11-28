@@ -34,7 +34,7 @@ A tétellista 12 nyelvtani témája, eredeti sorrendben. **A forráshiányos ré
 
 **Pótlandó:** a teljes kommunikációs modell önálló tanórai kidolgozása nincs meg a forrásokban.
 
-Forrás: `Magyar/A szöveg.yml`; `Magyar/Szöveg típusok.yml`.
+Forrás: [Magyar/A szöveg.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/Magyar/A%20sz%C3%B6veg.yml); [Magyar/Szöveg típusok.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/Magyar/Sz%C3%B6veg%20t%C3%ADpusok.yml).
 
 ## 2. A tömegkommunikáció
 
@@ -47,7 +47,7 @@ Forrás: `Magyar/A szöveg.yml`; `Magyar/Szöveg típusok.yml`.
 
 **Pótlandó:** a tömegkommunikáció fogalma, sajátos modellje, csatornái, műfajrendszere és a tanórán elvárt elemzési szempontok. Ezeket a néhány kapcsolódó adat nem helyettesíti.
 
-Forrás: `Magyar/A sztílus.yml`; `Magyar/Szöveg típusok.yml`; `Töri/Reformkor.yml`.
+Forrás: [Magyar/A sztílus.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/Magyar/A%20szt%C3%ADlus.yml); [Magyar/Szöveg típusok.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/Magyar/Sz%C3%B6veg%20t%C3%ADpusok.yml); [Töri/Reformkor.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/T%C3%B6ri/Reformkor.yml).
 
 ## 3. A nyelv mint jelrendszer
 
@@ -61,13 +61,25 @@ Forrás: `Magyar/A sztílus.yml`; `Magyar/Szöveg típusok.yml`; `Töri/Reformko
 
 **Pótlandó:** a jel fogalma, a jelek csoportjai és a nyelvi jel részletes jellemzése nem szerepel kidolgozva.
 
-Forrás: `Magyar/Az_ember_és_a_nyelv.yml`.
+Forrás: [Magyar/Az_ember_és_a_nyelv.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/Magyar/Az_ember_%C3%A9s_a_nyelv.yml).
 
 ## 4. Hangok, hangtörvények
 
-**Forráshiány.** A `Nyelvtipusok.yml` csak megemlíti a magánhangzó-illeszkedést. Nincs hozzá hangrendszer, szabálymagyarázat vagy példasor, ezért ezt nem tüntetem fel teljes tételként.
+**Részleges kidolgozás:** az új jegyzet három mássalhangzótörvényt tárgyal.
 
-**Pótlandó:** a tanórai hangtananyag és hangtörvények példákkal.
+| Jelenség | A forrás alapján rendezett magyarázat | Példa |
+|---|---|---|
+| **Összeolvadás** | Két különböző mássalhangzó kapcsolatából a kiejtésben egy harmadik hang keletkezik | szabadság: a d + s kapcsolat cs hangként hallatszik |
+| **Kiesés** | Több mássalhangzó találkozásakor egyikük elmarad a kiejtésből | mondta: a d kieshet |
+| **Rövidülés** | Hosszú mássalhangzó mássalhangzó mellett röviden hangzik | otthon: a tt rövidül |
+
+**Fontos:** hangjelenségekről van szó; a forrás „betűből lesz” megfogalmazása helyett a kiejtést kell figyelni. Az íráskép a példákban megmarad.
+
+A `Nyelvtipusok.yml` megemlíti a magánhangzó-illeszkedést, de nem fejti ki.
+
+**Pótlandó:** a hangrendszer, a magánhangzótörvények, a hasonulások és a többi tanórai hangtörvény teljes rendszere, szabályai és példái.
+
+Forrás: [Magyar/Éretségi.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/Magyar/%C3%89rets%C3%A9gi.yml), Mássalhangzó törvények; [Magyar/Nyelvtipusok.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/Magyar/Nyelvtipusok.yml).
 
 ## 5. Szóelemek
 
@@ -79,7 +91,7 @@ Forrás: `Magyar/Az_ember_és_a_nyelv.yml`.
 
 **Pótlandó:** a szótövek, képzők, jelek és ragok rendszere, sorrendje és elemzési példái.
 
-Forrás: `Magyar/Nyelvtipusok.yml`; `Magyar/A szöveg.yml`.
+Forrás: [Magyar/Nyelvtipusok.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/Magyar/Nyelvtipusok.yml); [Magyar/A szöveg.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/Magyar/A%20sz%C3%B6veg.yml).
 
 ## 6. Nyelvújítás és szóalkotási módok
 
@@ -109,7 +121,7 @@ Forrás: `Magyar/Nyelvtipusok.yml`; `Magyar/A szöveg.yml`.
 
 **Pótlandó:** a szóalkotási módok teljes rendszere és elemzési példái. A nyelvújítás eszközeinek felsorolása nem azonos a szóalkotás teljes nyelvtani tételével.
 
-Forrás: `Magyar/Magyarfelvilagosoda.yml`, Kazinczy és a nyelvújítás része; a reformkori PDF 14. oldala. A repó bizonytalan életrajzi és fordítási adatait kihagytam.
+Forrás: [Magyar/Magyarfelvilagosoda.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/Magyar/Magyarfelvilagosoda.yml), Kazinczy és a nyelvújítás része; a reformkori PDF 14. oldala. A repó bizonytalan életrajzi és fordítási adatait kihagytam.
 
 ## 7. Szófajok
 
@@ -119,7 +131,7 @@ A szövegtani anyag a **névelőt, névmást és sorszámnevet** a mondatok öss
 
 **Pótlandó:** a szófajok csoportjai, jellemzői, mondatbeli használata és gyakorlópéldák.
 
-Forrásrészlet: `Magyar/A szöveg.yml`.
+Forrásrészlet: [Magyar/A szöveg.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/Magyar/A%20sz%C3%B6veg.yml).
 
 ## 8. A szöveg szerkezete, típusai
 
@@ -164,7 +176,7 @@ Forrásrészlet: `Magyar/A szöveg.yml`.
 - **Monologikus:** egy beszélő hosszabb közlése; **dialogikus:** két résztvevő; **polilogikus:** kettőnél több résztvevő.
 - **Digitális szöveg:** az írásbeliség és szóbeliség jegyei keveredhetnek; például chat, SMS, komment.
 
-Forrás: `Magyar/A szöveg.yml`; `Magyar/Szöveg típusok.yml`.
+Forrás: [Magyar/A szöveg.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/Magyar/A%20sz%C3%B6veg.yml); [Magyar/Szöveg típusok.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/Magyar/Sz%C3%B6veg%20t%C3%ADpusok.yml).
 
 ## 9. A szövegalkotás alapelvei
 
@@ -184,12 +196,32 @@ Forrás: `Magyar/A szöveg.yml`; `Magyar/Szöveg típusok.yml`.
 - A mondatok kapcsolódjanak egymáshoz tartalmilag és nyelvtanilag is.
 - A befejezés foglalja össze és zárja le az előzőeket.
 
+### Az új kisérettségi szövegalkotási feladat
+
+A [Magyar/Szövegalkotás.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/Magyar/Sz%C3%B6vegalkot%C3%A1s.yml) szerint **három lehetőségből egyet kell választani**:
+
+| Lehetőség | Megadott segítség / elvárás |
+|---|---|
+| Verselemzés | Megadott szöveg és szempont |
+| Novellaelemzés | Megadott szöveg és szempont |
+| Esszé | Megadott téma, három mű egymás melletti elemzése; a jegyzet szerint használható szöveggyűjtemény |
+
+**Terjedelem a tanórai jegyzet szerint:** célérték 400 szó, minimum 360, maximum 800 szó. Ez a helyi kisérettségi feljegyzése, nem országos érettségi szabály.
+
+### Műelemzési ellenőrzőlista
+
+- **Vers:** cím, hangulat, műfaj, téma, beszédhelyzet, szerkezet, verselés és rímelés, költői képek és eszközök, értelmezés.
+- **Novella:** alaphelyzet → bonyodalom/konfliktus → kibontakozás → tetőpont/fordulat → megoldás; cím, cselekmény, helyszín és idő, szereplők jellemzése.
+- A novellaelemzés bevezetésében a műfaj fogalma és a szerzőhöz kapcsolódó releváns adatok is szerepelhetnek.
+
+Forrás ehhez a két részhez: [Magyar/Szövegalkotás.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/Magyar/Sz%C3%B6vegalkot%C3%A1s.yml); [Magyar/Mű_Elemzés.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/Magyar/M%C5%B1_Elemz%C3%A9s.yml).
+
 ### Iskolai szövegtípusok
 
 - **Írott:** műelemzés, levél, érvelő esszé, dolgozat, jegyzet.
 - **Szóbeli:** felelet, jelentés, kiselőadás.
 
-Forrás: `Magyar/Iskolai szövegtipusok.yml`; `Magyar/A szöveg.yml`; `Magyar/Szöveg típusok.yml`; `Magyar/A sztílus.yml`.
+Forrás: [Magyar/Iskolai szövegtipusok.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/Magyar/Iskolai%20sz%C3%B6vegtipusok.yml); [Magyar/A szöveg.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/Magyar/A%20sz%C3%B6veg.yml); [Magyar/Szöveg típusok.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/Magyar/Sz%C3%B6veg%20t%C3%ADpusok.yml); [Magyar/A sztílus.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/Magyar/A%20szt%C3%ADlus.yml).
 
 ## 10. Stílusrétegek
 
@@ -218,13 +250,20 @@ Forrás: `Magyar/Iskolai szövegtipusok.yml`; `Magyar/A szöveg.yml`; `Magyar/Sz
 
 A levél fontos elemei a feladó és címzett adatai, a tárgy, megszólítás, tagolt tartalom, lezárás és aláírás. Ez iskolai műfaji összefoglaló, nem egyes okiratok jogi követelményeinek felsorolása.
 
-Forrás: `Magyar/A sztílus.yml`.
+Forrás: [Magyar/A sztílus.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/Magyar/A%20szt%C3%ADlus.yml).
 
 ## 11. Az egyszerű mondat
 
-**Forráshiány.** Nem található önálló mondattani jegyzet vagy elemzési minta.
+**Részleges: szószerkezeti példák már vannak, teljes mondattan nincs.**
 
-**Pótlandó:** az egyszerű mondat fajtái, mondatrészek, szerkezeti viszonyok és ábrázolásuk a tanórai követelmények szerint.
+- **Alárendelő kapcsolat:** a tagok között nyelvtani függés van; a forrás példája a **szép virág**, amelyben a „milyen?” kérdés a jelzőre kérdez.
+- **Mellérendelő kapcsolat:** a forrás példája a **fekete és fehér**.
+
+**Forráspontosítás:** a jegyzet „Szóösszetétel” cím alatt szerepelteti ezeket, de a különírt példák szószerkezetek. Ezért nem kerültek a szóalkotási módok kidolgozásába.
+
+**Pótlandó:** az egyszerű mondat fajtái, a mondatrészek teljes rendszere, szerkezeti viszonyok és ábrázolásuk; további mondatértelmezési gyakorlatok.
+
+Forrás: [Magyar/Éretségi.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/Magyar/%C3%89rets%C3%A9gi.yml), Szövegértés nyelvtani feladathoz.
 
 ## 12. Az ember és a nyelv
 
@@ -262,4 +301,4 @@ A kétnyelvűséget a repó szűkebben, anyanyelvi szintű használatként írja
 - A nyelvek nem feltétlenül tiszta típusok; az uralkodó jelleg alapján soroljuk őket csoportba.
 - A repó ellentmondó nyelvbesorolásait nem másoltam át.
 
-Forrás: `Magyar/Az_ember_és_a_nyelv.yml`; `Magyar/Nyelvtipusok.yml`; `Magyar/Romantika.yml`, Parainesis-rész.
+Forrás: [Magyar/Az_ember_és_a_nyelv.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/Magyar/Az_ember_%C3%A9s_a_nyelv.yml); [Magyar/Nyelvtipusok.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/Magyar/Nyelvtipusok.yml); [Magyar/Romantika.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/Magyar/Romantika.yml), Parainesis-rész.

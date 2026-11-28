@@ -6,7 +6,7 @@ A kérdések saját gyakorlófeladatok, **nem hivatalos érettségi feladatok**.
 
 Válaszvázlatok: [Irodalom.md](Irodalom.md).
 
-1. Az Odüsszeia kidolgozásához előbb pótolni kell a forrást. Teljes műelemzés ebből a csomagból nem kérhető számon.
+1. Ismertesd az eposz jellemzőit és a felsorolt eposzi kellékeket! Melyik műhöz tartozik Télemakhosz? Az Odüsszeia részletes cselekményéhez még forráspótlás kell.
 
 2. Mutasd be a görög színházat! Az Antigoné konfliktusának elemzéséhez még forráspótlás kell.
 
@@ -32,7 +32,7 @@ Válaszvázlatok: [Irodalom.md](Irodalom.md).
 
 13. Csoportosítsd a Tragédia színeit! Három álomképen mutasd be az eszme és megvalósulása ellentétét!
 
-14. Hasonlítsd össze az Ágnes asszony és a Szondi két apródja konfliktusát! Az utóbbiban különítsd el az idősíkokat és a beszélőket!
+14. Hasonlítsd össze az Ágnes asszony és a Szondi két apródja konfliktusát! Az utóbbiban különítsd el az idősíkokat és a beszélőket! Miben más a Híd-avatás nagyvárosi társadalomkritikája?
 
 ## Magyar
 
@@ -44,7 +44,7 @@ Válaszvázlatok: [Magyar.md](Magyar.md).
 
 3. Miért nevezhető a nyelv emberi jelrendszernek? A jel fogalmának és típusainak részletes kifejtéséhez még kell forrás.
 
-4. A hangok és hangtörvények tételéhez előbb pótold a tanórai anyagot; ebből a jegyzetből nem kérhető számon a teljes tétel.
+4. Magyarázd meg az összeolvadást, kiesést és rövidülést a szabadság, mondta és otthon példákon! Miért kell elkülöníteni a hangot a betűtől? A teljes hangtani rendszer még hiányos.
 
 5. Mit tudsz a morféma és toldalék szerepéről a megadott részletek alapján? A teljes szóelemtani rendszerhez forráspótlás szükséges.
 
@@ -54,11 +54,11 @@ Válaszvázlatok: [Magyar.md](Magyar.md).
 
 8. Ismertesd a szöveg szerkezetét, összetartó elemeit és a szövegtípusok csoportosítását!
 
-9. Vezesd végig egy tervezett iskolai szöveg elkészítését az ötleteléstől az ellenőrzésig!
+9. Vezesd végig egy tervezett iskolai szöveg elkészítését az ötleteléstől az ellenőrzésig! Sorold fel a vers és a novella elemzési szempontjait, valamint a helyi szövegalkotási feladat három lehetőségét!
 
 10. Hasonlítsd össze a hat stílusréteget cél, szóhasználat és példaműfaj alapján!
 
-11. Az egyszerű mondat elemzéséhez előbb pótold a mondattani jegyzetet.
+11. Mutasd be az alá- és mellérendelő szószerkezetet a szép virág és a fekete és fehér példákon! Miért nem szóösszetételek ezek? A teljes mondattanhoz forráspótlás kell.
 
 12. Magyarázd meg a nyelvi relativizmus, determinizmus és identitás fogalmát! Különítsd el a kétnyelvűséget és kettősnyelvűséget!
 
@@ -66,7 +66,7 @@ Válaszvázlatok: [Magyar.md](Magyar.md).
 
 Válaszvázlatok: [Tori.md](Tori.md).
 
-1. Az athéni demokrácia követelménylistája megvan, a kidolgozás hiányzik; a részletes felelethez előbb forrást kell pótolni.
+1. Mutasd be Kleiszthenész területi reformját, a bulét, népgyűlést, esküdtbíróságot és a sztratégosz tisztségét! Mi a közvetlen demokrácia korlátja? A jogosultság pontos feltételeihez még forrás kell.
 
 2. Mutasd be a kereszténység kialakulását és terjedését Jézustól az állami elismerésig! Mi Pál szerepe?
 
@@ -88,13 +88,13 @@ Válaszvázlatok: [Tori.md](Tori.md).
 
 11. Vezesd végig az összefüggést a felfedezések okaitól a gyarmatosításon át a korai kapitalizmusig!
 
-12. Ismertesd a reformáció kezdetét, magyarországi terjedését és kulturális hatását! Mi Pázmány szerepe?
+12. Ismertesd a reformáció kezdetét, magyarországi terjedését és kulturális hatását! Hasonlítsd össze Luther és Kálvin tanait! Mi Pázmány szerepe?
 
 13. Mely társadalmi és nemzetközi körülmények segítették, majd gyengítették a Rákóczi-szabadságharcot? Értékeld a békét!
 
 14. Mutasd be Mária Terézia három kiemelt rendeletét, mindegyiknél külön az eszközt, célt és hatást!
 
-15. Miért Angliában bontakozott ki az ipari forradalom? Hogyan kapcsolódik össze textilipar, gőzerő és vasút?
+15. Miért Angliában bontakozott ki az ipari forradalom? Hogyan kapcsolódik össze textilipar, gőzerő és vasút? Térj ki a burzsoáziára, proletariátusra és környezeti következményekre is!
 
 16. Vesd össze Széchenyi és Kossuth programját! Magyarázd meg az érdekegyesítés, közteherviselés és örökváltság fogalmát!
 

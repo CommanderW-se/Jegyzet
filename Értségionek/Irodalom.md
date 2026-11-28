@@ -4,7 +4,27 @@ A „Kisérettségi tételek – 2026–27 ősz” sorrendjében. A **kiemelt fo
 
 ## 1. Homérosz: Odüsszeia
 
-**Forráshiány.** A tétel címe szerepel a listán, de a feldolgozott repóban és mellékletekben nem található hozzá önálló jegyzet vagy műelemzés. A cselekményt, szerkezetet, szereplőket és eposzi jellemzőket ezért nem egészítettem ki emlékezetből.
+**Részleges kidolgozás:** az új anyag már megadja a műhöz kapcsolódó alapadatokat és az eposz általános jellemzőit; önálló Odüsszeia-elemzés továbbra sincs.
+
+- **Szerző:** Homérosz. **Műfaj:** eposz. A mintafeladat **Télemakhoszt** rendeli a műhöz.
+- **Eposz:** nagy terjedelmű, verses alkotás; hősét emberfeletti képességek jellemezhetik, az istenek segítik vagy hátráltatják.
+- Versformája a jegyzetben **hexameter**.
+
+### Eposzi kellékek a tanórai felsorolásban
+
+| Fogalom | Jelentés |
+|---|---|
+| **Invokáció** | Segítségkérés a múzsától |
+| **Propozíció** | Témamegjelölés |
+| **In medias res** | A dolgok közepébe vágó kezdés |
+| **Enumeráció** | Seregszemle |
+| **Állandó jelző** | A szereplőhöz visszatérően kapcsolódó jelző |
+
+A forrás a hexametert és az isteni beavatkozást is a felsoroláshoz kapcsolja. Ezek itt **általános műfaji szempontok**, nem az Odüsszeia konkrét szöveghelyeinek elemzései. A `Mű_Elemzés.yml` „nem verses” csoportcíme ellentmond a saját „verses forma” meghatározásának; az utóbbit követtem.
+
+**Pótlandó:** a cselekmény, szerkezet, teljes szereplőrendszer és a fenti jellemzők konkrét Odüsszeia-példái.
+
+Forrás: [Magyar/mintafeladat.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/Magyar/mintafeladat.yml); [Magyar/Éretségi.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/Magyar/%C3%89rets%C3%A9gi.yml); [Magyar/Mű_Elemzés.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/Magyar/M%C5%B1_Elemz%C3%A9s.yml).
 
 ## 2. Szophoklész: Antigoné
 
@@ -20,7 +40,7 @@ A „Kisérettségi tételek – 2026–27 ősz” sorrendjében. A **kiemelt fo
 
 **Pótlandó:** az Antigoné konkrét konfliktusa, szereplőrendszere, cselekménye és értelmezése.
 
-Forrás: `Magyar/Színjátszás.yml`; `Magyar/Összefoglalás.yml`.
+Forrás: [Magyar/Színjátszás.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/Magyar/Sz%C3%ADnj%C3%A1tsz%C3%A1s.yml); [Magyar/Összefoglalás.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/Magyar/%C3%96sszefoglal%C3%A1s.yml).
 
 ## 3. Biblia
 
@@ -35,6 +55,18 @@ Forrás: `Magyar/Színjátszás.yml`; `Magyar/Összefoglalás.yml`.
 - **Apostolok cselekedetei:** az ősegyház kialakulása; Péter és Pál kiemelt szerepe.
 - **Apostoli levelek:** keresztény közösségeknek szóló tanítások.
 - **János jelenései:** az utolsó ítélethez kapcsolódó látomások.
+
+### Bibliai nevek az új mintafeladatban
+
+| Név | Kapcsolódó történet / irat | Rész |
+|---|---|---|
+| **Mózes** | A Vörös-tenger kettéválasztásának története | Ószövetség |
+| **Noé** | Bárkaépítés | Ószövetség |
+| **Jónás** | Ninivébe küldött próféta | Ószövetség |
+| **Júdás** | Jézus elárulása | Újszövetség |
+| **Lukács** | Lukács evangéliuma | Újszövetség |
+
+Forrás ehhez a táblázathoz: [Magyar/mintafeladat.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/Magyar/mintafeladat.yml).
 
 ### Történetek és tanítások a mellékletekben
 
@@ -53,7 +85,7 @@ Forrás: `Magyar/Színjátszás.yml`; `Magyar/Összefoglalás.yml`.
 
 **Pótlandó:** a tanórán kijelölt bibliai műrészletek pontos listája és részletes irodalmi elemzése.
 
-Forrás: `pegYYzrs.jpg`, `14HYqpXl.jpg`, `sMbObVes.jpg`, `e-KAKPHN.jpg`; `Magyar/Romantika.yml`; `Magyar/Madách.Imre.yml`; a reformációs PDF 10. oldala.
+Forrás: `pegYYzrs.jpg`, `14HYqpXl.jpg`, `sMbObVes.jpg`, `e-KAKPHN.jpg`; [Magyar/Romantika.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/Magyar/Romantika.yml); [Magyar/Madách.Imre.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/Magyar/Mad%C3%A1ch.Imre.yml); a reformációs PDF 10. oldala.
 
 ## 4. A reneszánsz: Janus Pannonius
 
@@ -68,7 +100,7 @@ Forrás: `pegYYzrs.jpg`, `14HYqpXl.jpg`, `sMbObVes.jpg`, `e-KAKPHN.jpg`; `Magyar
 
 **Pótlandó:** a kijelölt Janus-versek és elemzésük. A tétellista nem nevezi meg a verseket.
 
-Forrás: `Magyar/Reneszánsz is.yml`; `Történelem3.pdf`, 14–15. oldal.
+Forrás: [Magyar/Reneszánsz is.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/Magyar/Renesz%C3%A1nsz%20is.yml); `Történelem3.pdf`, 14–15. oldal.
 
 ## 5. Shakespeare-i színház; Rómeó és Júlia
 
@@ -96,7 +128,7 @@ Az expozíció ismerteti a szereplőket, a helyszínt, az időt és az alaphelyz
 
 **Pótlandó:** a részletes cselekmény és a teljes szereplőrendszer. A Hamlethez nincs kidolgozás, ezért a listán megengedett Rómeó és Júlia változatot vettem alapul. A Globe egymásnak ellentmondó évszámait kihagytam.
 
-Forrás: `Magyar/Színjátszás.yml`; `Magyar/Összefoglalás.yml`; `Magyar/william Shakespeare.yml`.
+Forrás: [Magyar/Színjátszás.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/Magyar/Sz%C3%ADnj%C3%A1tsz%C3%A1s.yml); [Magyar/Összefoglalás.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/Magyar/%C3%96sszefoglal%C3%A1s.yml); [Magyar/william Shakespeare.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/Magyar/william%20Shakespeare.yml).
 
 ## 6. A felvilágosodás: Voltaire – Candide
 
@@ -132,7 +164,7 @@ Forrás: `Magyar/Színjátszás.yml`; `Magyar/Összefoglalás.yml`; `Magyar/will
 - **Kert és munka:** a boldogságot a tevékeny életben, a saját feladatok elvégzésében keresik.
 - Az elvont optimizmus helyett a tapasztalat és a cselekvés kerül előtérbe.
 
-Forrás: `Magyar/Felavilágosodás.yml`.
+Forrás: [Magyar/Felavilágosodás.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/Magyar/Felavil%C3%A1gosod%C3%A1s.yml).
 
 ## 7. Francia klasszicista színház: Molière – Tartuffe
 
@@ -166,7 +198,7 @@ Forrás: `Magyar/Felavilágosodás.yml`.
 - **Helyzetkomikum:** a szituáció teszi nevetségessé a szereplőket.
 - **Értelmezés:** az álszentség és a hiszékenység egymást erősíti; a mű a képmutatást és a vak elfogultságot bírálja.
 
-Forrás: `Magyar/Klaszsicizmus.yml`; `Magyar/Összefoglalás.yml`.
+Forrás: [Magyar/Klaszsicizmus.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/Magyar/Klaszsicizmus.yml); [Magyar/Összefoglalás.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/Magyar/%C3%96sszefoglal%C3%A1s.yml).
 
 ## 8. Puskin: Anyegin
 
@@ -188,7 +220,7 @@ Forrás: `Magyar/Klaszsicizmus.yml`; `Magyar/Összefoglalás.yml`.
 
 **Pótlandó:** a részletes cselekmény, a levelek és a párbaj elemzése nem kidolgozott a rendelkezésre álló jegyzetben.
 
-Forrás: `Magyar/Romantika.yml`, „orosz romantika / Anyegein” rész.
+Forrás: [Magyar/Romantika.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/Magyar/Romantika.yml), „orosz romantika / Anyegein” rész.
 
 ## 9. Katona József: Bánk bán
 
@@ -220,7 +252,7 @@ Forrás: `Magyar/Romantika.yml`, „orosz romantika / Anyegein” rész.
 
 **Pótlandó:** a repó cselekményvázlata a IV. felvonásnál megszakad; a végkifejlet részletes elemzését nem pótoltam külső forrásból. A dráma és az opera adatait nem szabad összekeverni.
 
-Forrás: `Magyar/Romantika.yml`, „Katona József” rész.
+Forrás: [Magyar/Romantika.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/Magyar/Romantika.yml), „Katona József” rész.
 
 ## 10. Vörösmarty Mihály lírája
 
@@ -261,7 +293,7 @@ Forrás: `Magyar/Romantika.yml`, „Katona József” rész.
 
 **Összevetés:** közösségi küzdelem → az emberiség miatti kétség → történelmi pusztulás → a remény lehetősége. Ez a négy feldolgozott vers összehasonlításának vázlata, nem minden versre érvényes fejlődési szabály.
 
-Forrás: `Magyar/Romantika.yml`, Vörösmarty verseinek elemzései.
+Forrás: [Magyar/Romantika.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/Magyar/Romantika.yml), Vörösmarty verseinek elemzései.
 
 ## 11. Jókai Mór utópiái: Az arany ember
 
@@ -286,7 +318,7 @@ Forrás: `Magyar/Romantika.yml`, Vörösmarty verseinek elemzései.
 - **Senki szigete:** a pénz és társadalmi érdekek világával szembeállított menedék; ez adja utópikus szerepét.
 - A végkifejlet a másik élet választásának lehetőségét teremti meg Tímár számára.
 
-Forrás: `Magyar/JókaiMór.yml`.
+Forrás: [Magyar/JókaiMór.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/Magyar/J%C3%B3kaiM%C3%B3r.yml).
 
 ## 12. Petőfi: A helység kalapácsa; Az apostol
 
@@ -320,7 +352,7 @@ Forrás: `Magyar/JókaiMór.yml`.
 - **Magánélet és küldetés:** családi felelősség és közéleti feladat konfliktusa.
 - A zárlat a személyes tragédia mellett megőrzi a jövőbe vetett hit lehetőségét.
 
-Forrás: `Magyar/Romantika.yml`, Petőfi műveinek része. A műbeli családtagok és az életrajz összecsúszó adatait nem vettem át.
+Forrás: [Magyar/Romantika.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/Magyar/Romantika.yml), Petőfi műveinek része. A műbeli családtagok és az életrajz összecsúszó adatait nem vettem át.
 
 ## 13. Madách: Az ember tragédiája
 
@@ -362,9 +394,21 @@ Forrás: `Magyar/Romantika.yml`, Petőfi műveinek része. A műbeli családtago
 - A végső keretben Éva anyasága meghiúsítja Ádám önpusztító tervét.
 - A mű a biztos jövőtudás helyett a **küzdelem és bizalom** vállalásához jut el.
 
-Forrás: `Magyar/Madách.Imre.yml`. A forrás pontatlan szerepmegjelöléseit és bizonytalan természettudományos számait kihagytam.
+Forrás: [Magyar/Madách.Imre.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/Magyar/Mad%C3%A1ch.Imre.yml). A forrás pontatlan szerepmegjelöléseit és bizonytalan természettudományos számait kihagytam.
 
 ## 14. Arany János balladái
+
+### A ballada és Arany korszakai
+
+**„Tragédia dalban elbeszélve.”** Verses forma, sűrített cselekmény, párbeszédek és monológok, lelkiállapotok bemutatása; a kihagyások értelmezéséhez „olvasni kell a sorok között”. Ez a **balladai homály**.
+
+| Korszak a tanórai vázlatban | Jellemzők / példák |
+|---|---|
+| **Népies, 1848–1852** | Magyar történelmi témák, szabadságharc; A honvéd özvegye |
+| **Nagykőrösi, 1853–1857** | Lélektani és tragikus témák; A walesi bárdok, Szondi két apródja, Ágnes asszony |
+| **Késői, 1877** | Szerelmi konfliktus, nagyváros, babonaság; Tengeri-hántás, Híd-avatás |
+
+Forrás ehhez a részhez: [Magyar/doga.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/Magyar/doga.yml). A korszakhatárok a tanórai vázlat beosztását követik.
 
 ### Közös elemzési szempontok
 
@@ -412,7 +456,39 @@ Forrás: `Magyar/Madách.Imre.yml`. A forrás pontatlan szerepmegjelöléseit é
 - Keret: kártyán vesztes fiatal, éjféli hídjelenet, látomásos alakok.
 - A sorra megjelenő sorsok különböző társadalmi helyzeteket és válságokat mutatnak.
 - A magántragédiákból **általános társadalmi kép** alakul ki.
+- Az új értelmezés szerint a különböző sorsokat a **céltalanság és értelmetlenség érzése**, illetve az öngyilkosság motívuma kapcsolja össze.
+- **Társadalomkritika:** a nagyvárosi, felgyorsult élet feszültségei és a különböző társadalmi rétegek válságai jelennek meg.
+- **Hangvétel:** a téma tragikus, sötét és lehangoló; a stílusban irónia is érvényesül. Ez a repó tanórai értelmezése.
 - A népi hiedelem szerint a hidat az első emberi halál „avatja fel”.
 - **Pótlandó:** a zárlat szoros szövegelemzése; a repó kategorikus értelmezését a műszöveg nélkül nem kezeltem bizonyítottként.
 
-Forrás: `Magyar/AranyJános balládai.yml`.
+Forrás: [Magyar/AranyJános balládai.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/Magyar/AranyJ%C3%A1nos%20ball%C3%A1dai.yml).
+
+## Kiegészítés: műelemzés és felismerési gyakorlat
+
+**Verselemzés sorrendje a forrásban:** cím → hangulat → műfaj → téma → beszédhelyzet → szerkezet → verselés/rímelés → költői képek és eszközök → értelmezés.
+
+**Novella:** alaphelyzet → bonyodalom → kibontakozás → tetőpont → megoldás; a helyszínt, időt és szereplőjellemzést is vizsgáld.
+
+| Műfaji fogalom | A jegyzet lényege |
+|---|---|
+| Dal | Énekelhetőség, ritmus |
+| Epigramma | Rövid, csattanós; a forrás a disztichont és sírfelirati eredetet emeli ki |
+| Elégia | Szomorúság, veszteség |
+| Ars poetica | Költői hitvallás, a költő feladata |
+| Óda | Fennkölt dicsőítés |
+| Himnusz | Istent dicsőítő ének |
+
+**Korszakismétlés:** antikvitás – görög–római kultúra; középkor – vallásközpontúság, lovagi és trubadúrköltészet; reneszánsz – humanizmus, természet, harmónia; barokk – díszítettség; klasszicizmus – szabálykövetés; romantika – egyediség és tehetség. A korszakjegyzet pontatlan időhatárait nem vettem át.
+
+| Szereplő | Mű | Szerző | Műfaj a mintafeladatban |
+|---|---|---|---|
+| Kreón | Antigoné | Szophoklész | Tragédia |
+| Tímár Mihály | Az arany ember | Jókai Mór | Regény |
+| II. Endre | Bánk bán | Katona József | Tragédia |
+| Télemakhosz | Odüsszeia | Homérosz | Eposz |
+| Szilveszter | Az apostol | Petőfi Sándor | Elbeszélő költemény |
+| Lucifer | Az ember tragédiája | Madách Imre | Emberiségköltemény |
+| Orgon | Tartuffe | Molière | Komédia |
+
+Forrás: [Magyar/Mű_Elemzés.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/Magyar/M%C5%B1_Elemz%C3%A9s.yml); [Magyar/Korszakok.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/Magyar/Korszakok.yml); [Magyar/mintafeladat.yml](https://github.com/CommanderW-se/Jegyzet/blob/ce9cdc77b7edc32eb5a2a0eeb0b3d4e2dc8cd28e/Magyar/mintafeladat.yml). A helyi szövegalkotási feladat és terjedelem a `Magyar.md` 9. tételében található.
